@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blockchain RPS Game</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Подключаем Ethers.js локально -->
+    <script src="ethers.min.js"></script>
+</head>
+<body>
+    <header>
+        <h1>Rock Paper Scissors - GameFi</h1>
+        <button id="connectBtn" class="connect-btn">Connect Wallet</button>
+        <p id="walletAddress" class="wallet-address"></p>
+        <p id="balance" class="balance"></p>
+    </header>
+
+    <div class="score-board">
+        <div id="user-label" class="badge">user</div>
+        <div id="computer-label" class="badge">computer</div>
+        <span id="user-score">0</span>:<span id="computer-score">0</span>
+    </div>
+
+    <div class="result">
+        <p>Make your choice and confirm transaction!</p>
+    </div>
+
+    <div class="choices">
+        <div class="choice" id="r">
+            <img src="images/rock.png" alt="Rock">
+        </div>
+        <div class="choice" id="p">
+            <img src="images/paper.png" alt="Paper">
+        </div>
+        <div class="choice" id="s">
+            <img src="images/scissors.png" alt="Scissors">
+        </div>
+    </div>
+
+    <p id="action-msg">Connect your wallet to start playing</p>
+
+    <!-- Индикатор загрузки -->
+    <div id="loading" class="loading" style="display: none;">
+        <div class="spinner"></div>
+        <p>Waiting for transaction confirmation...</p>
+    </div>
+
+    <script src="app.js" charset="utf-8"></script>
+</body>
+</html>
